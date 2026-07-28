@@ -26,16 +26,19 @@
         }
        @media only screen and (max-width: 450px) {
     
-    #clock{
-        width: 150px;
-            height: 150px;
-            font-size: 55px;
-    }
-    .name{
-            font-size: 50px;
+        .name{
+    
+            font-size: 45px;
             display: flex;
             justify-content: center;
             align-items: center;
         }
+    #clock{
+        margin-top: 100px;
+        width: 150px;
+            height: 150px;
+            font-size: 55px;
+    }
+    
 }
 
