@@ -24,18 +24,9 @@
             font-size: 80px;
             
         }
-<<<<<<< HEAD
        @media only screen and (max-width: 380px) {
     body {
         background-color: red !important;
     }
 }
 
-=======
-        @media only screen and ( max-width:300px )
-        {
-            body{
-            background-color: red;
-            }
-        }
->>>>>>> 15dd4b132943dc50b1e7dba02ba7c8fb19735591
