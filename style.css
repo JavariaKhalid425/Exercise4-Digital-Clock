@@ -27,7 +27,7 @@
        @media only screen and (max-width: 450px) {
     
         .name{
-    
+            margin-top:70px ;
             font-size: 45px;
             display: flex;
             justify-content: center;
