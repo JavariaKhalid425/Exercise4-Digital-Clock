@@ -24,3 +24,9 @@
             font-size: 80px;
             
         }
+        @media only screen and ( max-width:412px )
+        {
+            body{
+            background-color: red;
+            }
+        }
